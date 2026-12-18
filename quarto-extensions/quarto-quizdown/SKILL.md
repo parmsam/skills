@@ -82,6 +82,19 @@ shuffle_answers: true
 ```
 ````
 
+## Checking Answers Per Question
+
+By default each quiz shows a **Check answer** button so readers can grade the current question immediately (feedback clears when the answer changes or they navigate). End-of-quiz results still work.
+
+Turn it off for the whole document in the YAML header:
+
+```yaml
+quizdown:
+  check-answers: false
+```
+
+Or per quiz with `check_answers: false` (or `true`) in the quiz's options block; this overrides the document setting.
+
 ## Hints and Rich Content
 
 **Hints** — shown to the user on demand, using blockquote syntax:
